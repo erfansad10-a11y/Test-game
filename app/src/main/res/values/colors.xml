@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shah_dark_bg">#17191E</color>
+    <color name="shah_gold">#D6AD55</color>
+    <color name="shah_persian_blue">#173C63</color>
+    <color name="shah_turquoise">#269D98</color>
+    <color name="shah_sandstone">#C6A77B</color>
+    <color name="shah_ivory">#EFE6D4</color>
+    <color name="shah_crimson">#8C2937</color>
+</resources>

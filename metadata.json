@@ -1,0 +1,6 @@
+{
+  "name": "Shahanshah",
+  "description": "Persian Empire 2D castle defense game inspired by Shahnameh mythology",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

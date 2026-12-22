@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Shahanshah</string>
+    <string name="title_persian">شاهنشاه</string>
+    <string name="subtitle_empire">امپراتوری پارس</string>
+    <string name="action_play">شروع نبرد</string>
+    <string name="action_continue">ادامه نبرد</string>
+    <string name="nav_battle">نبرد</string>
+    <string name="nav_heroes">قهرمانان</string>
+    <string name="nav_castle">دژ</string>
+    <string name="nav_inventory">تجهیزات</string>
+    <string name="nav_map">نقشه</string>
+    <string name="nav_missions">مأموریت</string>
+    <string name="nav_settings">تنظیمات</string>
+</resources>
